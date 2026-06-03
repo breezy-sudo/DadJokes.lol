@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DadJokes.lol — The Internet's Cheesiest Corner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boogaloo&family=Nunito:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="app.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+</head>
+
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="logo">
+                <span class="logo-emoji">👨</span>
+                <span class="logo-text">DadJokes<span class="logo-dot">.lol</span></span>
+            </div>
+            <div class="header-stats">
+                <span id="jokeCounter">0 jokes loaded</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-badge">⚠️ Warning: Eye-rolls guaranteed</div>
+            <h1 class="hero-title">The Internet's <em>Cheesiest</em> Corner</h1>
+            <p class="hero-sub">Fresh dad jokes, delivered one groan at a time. Built by a real developer, powered by
+                questionable humour.</p>
+
+            <div class="cta-area">
+                <button id="mainBtn" class="btn-main" aria-label="Get a new dad joke">
+                    <span class="btn-icon">🎲</span>
+                    <span class="btn-label">Hit me with a joke</span>
+                </button>
+                <button id="clearBtn" class="btn-ghost" aria-label="Clear all jokes">Clear all</button>
+            </div>
+        </div>
+
+        <!-- Floating decorations -->
+        <div class="float-dec dec1">😂</div>
+        <div class="float-dec dec2">💀</div>
+        <div class="float-dec dec3">🧀</div>
+        <div class="float-dec dec4">🥁</div>
+    </section>
+
+    <!-- ===== JOKE FEED ===== -->
+    <main class="feed-section">
+        <div class="feed-header" id="feedHeader" style="display:none;">
+            <h2>Your Joke Collection</h2>
+            <div class="feed-actions">
+                <button id="shuffleBtn" class="btn-small">🔀 Shuffle</button>
+                <button id="copyAllBtn" class="btn-small">📋 Copy all</button>
+            </div>
+        </div>
+
+        <div class="empty-state" id="emptyState">
+            <div class="empty-icon">🫙</div>
+            <p>Your joke jar is empty.<br>Press the button above to fill it up!</p>
+        </div>
+
+        <ul id="jokes" aria-live="polite" aria-label="Joke list"></ul>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <p>Hand-crafted with 💛 and bad humour &nbsp;•&nbsp; Jokes via <a href="https://icanhazdadjoke.com"
+                target="_blank" rel="noopener">icanhazdadjoke.com</a></p>
+        <p class="footer-tiny">Built by Breezy-sudo. Maybe not 👀</p>
+    </footer>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
